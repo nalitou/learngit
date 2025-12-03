@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    printf("Version 3\n");
+    printf("Version 2\n");
     return 0;
 }
